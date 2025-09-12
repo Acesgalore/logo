@@ -1,0 +1,3 @@
+to square :length
+repeat 4 [fd length rt 90]
+end
